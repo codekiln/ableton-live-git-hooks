@@ -1,0 +1,8 @@
+# rumdl config for a Logseq graph kept in ableton-live-git-hooks-docs/. Logseq writes pages and journals as tab-indented
+# outlines, not CommonMark, so rumdl reports that format as errors and its fixes break pages.
+[global]
+# Skip the graph's pages and journals; other Markdown, such as README.md, is still checked.
+# Patterns resolve against the repository root, not this file.
+exclude = ["ableton-live-git-hooks-docs/pages/**", "ableton-live-git-hooks-docs/journals/**"]
+# Skip those files when they are named on the command line too, not only in directory scans.
+force-exclude = true
